@@ -37,3 +37,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+# Task3: 打印输出文件形状
